@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نجد | عالمك الأفضل</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: url('IMG_0019.png') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+    .logo {
+      height: 60px;
+    }
+    .menu-icon {
+      font-size: 30px;
+      cursor: pointer;
+    }
+    nav {
+      display: none;
+      flex-direction: column;
+      background: rgba(0,0,0,0.8);
+      position: absolute;
+      top: 70px;
+      right: 20px;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 0;
+    }
+    .hero {
+      text-align: center;
+      margin-top: 100px;
+      font-size: 24px;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 15px;
+      width: 60%;
+      margin-right: auto;
+      margin-left: auto;
+    }
+    section {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      margin: 20px auto;
+      border-radius: 15px;
+      width: 80%;
+    }
+    section h2 {
+      color: #00ffcc;
+    }
+    button, input, textarea {
+      font-family: 'Cairo', sans-serif;
+      border: none;
+      padding: 10px;
+      border-radius: 15px;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    input, textarea {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    button {
+      background-color: #00aaff;
+      color: white;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      font-size: 14px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="BAC6ECB2-1251-4D9F-8B04-A5EE6F2FAAD4.png" alt="شعار نجد" class="logo">
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+      <a href="#">الصفحة الرئيسية</a>
+      <a href="#rules">قوانين نجد</a>
+      <a href="#apply">تقديم الطاقم</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <p>في نجد أن نخلق لك عالماً تفوز فيه، تعيش فيه، تعلمت أن نهايته لك بحُب اللاعبين وبروح ما ترضى إلا القمة.</p>
+  </div>
+
+  <section id="rules">
+    <h2>قوانين الديسكورد</h2>
+    <p>احترام جميع الأعضاء. يمنع السب أو الإساءة.</p>
+    <h2>قوانين عامة</h2>
+    <p>ممنوع الغش أو استغلال الثغرات داخل اللعبة.</p>
+    <h2>قوانين الإجرام</h2>
+    <p>يمنع استخدام الأسلحة الثقيلة في مناطق مدنية.</p>
+    <h2>قوانين الوظائف</h2>
+    <p>يجب الالتزام بدوام الوظيفة وعدم التهاون في المهام.</p>
+    <h2>قوانين الاقتصاد</h2>
+    <p>يمنع التلاعب بالأسعار أو استغلال اللاعبين الجدد.</p>
+  </section>
+
+  <section id="apply">
+    <h2>تقديم الطاقم</h2>
+    <form action="mailto:abbylhml@gmail.com" method="post" enctype="text/plain">
+      <label>اسمك في الديسكورد:</label>
+      <input type="text" name="discord" required>
+
+      <label>العمر:</label>
+      <input type="number" name="age" required>
+
+      <label>ليش ودك تصير من الطاقم؟</label>
+      <textarea name="reason" rows="4" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <footer>
+    جميع الحقوق محفوظة © تحت إشراف NOOR العربي
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('navMenu');
+      menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+    }
+  </script>
+</body>
+</html>
